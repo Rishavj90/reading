@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+backend/app.db
+backend/app.db-wal
+backend/app.db-shm
+uploads/
+covers/
